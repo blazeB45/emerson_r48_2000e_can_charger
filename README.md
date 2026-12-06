@@ -1,5 +1,7 @@
 # Emerson R48-2000eR CAN controller (first stage)
 
+> **Full write-up:** [Control an Emerson R48-2000eR rectifier over CAN with an ESP32-C3 and MCP2515 to charge a LiFePO4 battery](https://esp32-lab.techmediaconsulting.com/projects/r48-2000e-can-charger/) on ESP32 Lab: pinout of the rectifier connector, the CAN frames, and the problems I ran into.
+
 An ESP32-C3 SuperMini and an MCP2515 CAN module that set a fixed voltage and current limit on an Emerson R48-2000eR rectifier, used to charge a 16S LiFePO4 battery behind a BMS. Values are set in the code (`TARGET_V`, `TARGET_I`).
 
 A later version with an encoder, a display and Huawei R4850G2 support is in the combined firmware repository.
@@ -48,3 +50,10 @@ This rectifier delivers real power at 48 V. Put an ideal diode or MOSFET on its 
 ## License
 
 MIT, see the LICENSE file.
+
+## More from ESP32 Lab
+
+- [One ESP32-C3 controller for Huawei R4850G2 and Emerson R48-2000e rectifiers over CAN](https://esp32-lab.techmediaconsulting.com/projects/psu-can-controller-dual/)
+- [Testing an MCP2515 CAN module with an ESP32-C3: SPI check, loopback and listen-only](https://esp32-lab.techmediaconsulting.com/projects/mcp2515-esp32-c3-test/)
+
+All projects: <https://esp32-lab.techmediaconsulting.com/>
